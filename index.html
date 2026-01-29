@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>LAVA Creation Store</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<footer>
+  <h3>LAVA CREATION</h3>
+  <p>Follow Us</p>
+  <div class="social">
+    <a href="https://instagram.com/LAVA_CREATION" target="_blank">Instagram</a>
+    <a href="https://facebook.com/LAVA_CREATION_ORG" target="_blank">Facebook</a>
+    <a href="https://wa.me/94762379835" target="_blank">WhatsApp</a>
+  </div>
+  <p class="copy">© 2026 LAVA CREATION</p>
+</footer>
+
+<body>
+
+<header>
+  <div class="logo">
+    <img src="logo.png">
+    <h2>LAVA CREATION</h2>
+  </div>
+
+  <input type="text" id="search" placeholder="Search services..." onkeyup="searchProduct()">
+
+  <div class="nav-btns">
+    <button onclick="openAuth()">Login</button>
+    <button onclick="toggleCart()">🛒 <span id="cartCount">0</span></button>
+  </div>
+</header>
+
+<section class="hero">
+  <h1>Professional Digital Services</h1>
+  <p>Design • Web • Media • Branding</p>
+</section>
+<section class="upload">
+  <h2>Admin Media Upload</h2>
+  <input type="file" id="imgUpload" accept="image/*">
+  <button onclick="uploadImage()">Upload</button>
+  <div id="preview"></div>
+</section>
+
+
+<section class="products" id="products"></section>
+
+<!-- CART -->
+<div class="cart-panel" id="cartPanel">
+  <h2>Your Cart</h2>
+  <div id="cartItems"></div>
+  <h3 id="total"></h3>
+  <button onclick="checkout()">Checkout</button>
+</div>
+
+<!-- AUTH -->
+<div class="auth" id="authBox">
+  <div class="auth-box">
+    <h2>Login / Signup</h2>
+    <input id="user" placeholder="Username">
+    <input id="pass" type="password" placeholder="Password">
+    <button onclick="saveUser()">Continue</button>
+    <button onclick="closeAuth()">Close</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

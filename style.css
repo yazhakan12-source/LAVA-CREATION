@@ -1,0 +1,40 @@
+body{margin:0;background:#050c1f;color:white;font-family:arial;}
+header{display:flex;align-items:center;justify-content:space-between;padding:15px 30px;background:#020717;box-shadow:0 0 20px #00f7ff;}
+.logo{display:flex;align-items:center;}
+.logo img{width:45px;margin-right:10px;}
+input{padding:7px;border-radius:6px;border:none;}
+button{background:#00f7ff;border:none;padding:8px 14px;border-radius:6px;cursor:pointer;}
+.hero{text-align:center;padding:80px;}
+.products{display:grid;grid-template-columns:repeat(auto-fit,220px);gap:30px;justify-content:center;padding-bottom:60px;}
+.card{background:#03163b;padding:20px;border-radius:12px;box-shadow:0 0 15px #00f7ff;text-align:center;}
+.cart-panel{position:fixed;right:-320px;top:0;width:300px;height:100%;background:#021433;padding:20px;transition:.4s;}
+.auth{position:fixed;inset:0;background:#0009;display:none;align-items:center;justify-content:center;}
+.auth-box{background:#03163b;padding:30px;border-radius:12px;}
+@media(max-width:600px){
+ header{flex-direction:column;gap:10px;}
+}
+footer{
+  text-align:center;
+  padding:30px;
+  background:#020717;
+  box-shadow:0 0 20px #00f7ff inset;
+}
+.social a{
+  margin:0 10px;
+  color:#00f7ff;
+  text-decoration:none;
+}
+.copy{
+  opacity:.6;
+  margin-top:10px;
+}
+.upload{
+  text-align:center;
+  padding:40px;
+}
+.upload img{
+  width:120px;
+  margin:10px;
+  border-radius:10px;
+  box-shadow:0 0 10px cyan;
+}
